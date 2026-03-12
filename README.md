@@ -80,12 +80,14 @@ The model with the **lowest RMSE value** was selected as the best model.
 ### Sales Trend Graph
 Shows how sales change over time.
 
-![Sales Trend](images/sales_trend.png)
+![Sales Trend](sales_trend.png)
+
+---
 
 ### Prediction Graph
 Compares actual sales values with predicted sales values.
 
-![Prediction Graph](images/prediction_graph.png)
+![Prediction Graph](prediction_graph.png)
 
 
 ---
@@ -157,5 +159,6 @@ This project demonstrates how machine learning models can be applied to forecast
 ---
 
 ## Author
+
 
 Achakala Venkata Sai Likitha
